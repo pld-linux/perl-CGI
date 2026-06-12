@@ -6,14 +6,14 @@
 Summary:	CGI Perl module - simple CGI interface class
 Summary(pl.UTF-8):	Moduł Perla CGI - prosta klasa interfejsu do CGI
 Name:		perl-CGI
-Version:	4.71
+Version:	4.72
 Release:	1
 Epoch:		1
 # same as perl
 License:	GPL or Artistic
 Group:		Development/Languages/Perl
 Source0:	https://www.cpan.org/modules/by-module/CGI/CGI-%{version}.tar.gz
-# Source0-md5:	54c48a5f9ba261af5ac3f214758f2112
+# Source0-md5:	ea0c7b5b002f100f23b11ac9487088a9
 URL:		https://metacpan.org/dist/CGI
 BuildRequires:	perl-devel >= 1:5.8.1
 BuildRequires:	rpm-perlprov >= 4.3-0.20030610.20.2
