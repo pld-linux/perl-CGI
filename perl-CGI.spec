@@ -12,9 +12,10 @@ Epoch:		1
 # same as perl
 License:	GPL or Artistic
 Group:		Development/Languages/Perl
-Source0:	https://www.cpan.org/modules/by-module/CGI/CGI-%{version}.tar.gz
+Source0:	https://www.cpan.org/modules/by-module/CGI/LEEJO/CGI-%{version}.tar.gz
 # Source0-md5:	ea0c7b5b002f100f23b11ac9487088a9
 URL:		https://metacpan.org/dist/CGI
+BuildRequires:	perl-ExtUtils-MakeMaker
 BuildRequires:	perl-devel >= 1:5.8.1
 BuildRequires:	rpm-perlprov >= 4.3-0.20030610.20.2
 BuildRequires:	rpmbuild(macros) >= 1.745
